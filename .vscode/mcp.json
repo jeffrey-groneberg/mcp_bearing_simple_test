@@ -1,0 +1,11 @@
+{
+	"servers": {
+
+			"my-mcp-server-cd8b8a010": {
+			"url": "https://apim-mcp-test-csu.azure-api.net/mcp/mcp",
+			"type": "http"
+		}
+	
+	},
+	"inputs": []
+}
